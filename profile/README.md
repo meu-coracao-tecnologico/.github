@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/meu-coracao-tecnologico/.github/main/profile/img/capa-recorte.gif" alt="Meu Coração é Tecnológico. Na rua, no sol, sem guardar nenhuma resposta." width="100%">
+<img src="https://raw.githubusercontent.com/meu-coracao-tecnologico/.github/main/profile/img/capa-2x.png" alt="Meu Coração é Tecnológico. Na rua, no sol, sem guardar nenhuma resposta." width="100%">
 
 # Meu Coração é Tecnológico
 
