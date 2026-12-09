@@ -1,4 +1,8 @@
+<img src="img/capa.png" alt="Meu Coração é Tecnológico. Na rua, no sol, sem guardar nenhuma resposta." width="100%">
+
 # Meu Coração é Tecnológico
+
+> A triagem do coração que a FAMETRO leva para a rua: legível no sol, para qualquer adulto, sem guardar nenhuma resposta.
 
 Web app de triagem cardiovascular feito como projeto acadêmico na FAMETRO, Unidade Cachoeirinha. Gerente do projeto: Daniel da Silva Alves. Entrega final: `18/12/2026`.
 
